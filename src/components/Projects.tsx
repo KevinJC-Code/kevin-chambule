@@ -10,9 +10,10 @@ function Projects() {
           <p>Cada projeto é uma oportunidade de aprender algo novo e entregar valor real.</p>
         </div>
         <div className="projects-grid">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <article className="project-card" key={project.title}>
               <div className="project-preview" aria-hidden="true">
+                <span className="project-number">{String(index + 1).padStart(2, '0')}</span>
                 <ProjectIcon />
               </div>
               <div className="project-body">

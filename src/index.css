@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -7,51 +7,52 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --c-black: #0f1115;
-  --c-charcoal: #1a1e24;
-  --c-slate: #4b5563;
-  --c-mid: #9ca3af;
-  --c-light: #f3f4f6;
-  --c-white: #fff;
-  --c-orange: #e67e22;
-  --c-orange-hover: #cc6b19;
-  --c-amber: #f4a261;
-  --c-blue: #2b3a4e;
-  --c-purple: #6e5b7b;
-  --c-green: #6bbf8a;
+  --c-black: #080b10;
+  --c-charcoal: #0e131a;
+  --c-slate: #596777;
+  --c-mid: #9ba9b8;
+  --c-light: #f0f3f6;
+  --c-white: #f4f7fa;
+  --c-orange: #ff9a4d;
+  --c-orange-hover: #ffb36b;
+  --c-amber: #ffb36b;
+  --c-blue: #1b2b3b;
+  --c-purple: #51416c;
+  --c-green: #75d6a0;
   --container: 1200px;
-  --radius: 14px;
-  --radius-sm: 8px;
-  --nav-h: 72px;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --nav-h: 76px;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
-  --bg: var(--c-white);
-  --bg-alt: var(--c-light);
-  --surface: var(--c-white);
-  --text: var(--c-black);
-  --text-muted: var(--c-slate);
-  --border: #e5e7eb;
+  --heading: 'Space Grotesk', 'Inter', sans-serif;
+  --bg: #080b10;
+  --bg-alt: #0b1118;
+  --surface: #101720;
+  --text: #edf3f8;
+  --text-muted: #9ba9b8;
+  --border: rgb(161 182 203 / 13%);
   --accent: var(--c-orange);
   --accent-hover: var(--c-orange-hover);
-  --accent-text: var(--c-white);
-  --shadow: 0 4px 24px rgb(15 17 21 / 8%);
-  --shadow-hover: 0 12px 40px rgb(15 17 21 / 14%);
+  --accent-text: #111318;
+  --shadow: 0 16px 48px rgb(0 0 0 / 25%);
+  --shadow-hover: 0 24px 70px rgb(0 0 0 / 40%);
 
   color: var(--text);
   background: var(--bg);
 }
 
-:root[data-theme='dark'] {
-  --bg: var(--c-black);
-  --bg-alt: var(--c-charcoal);
-  --surface: var(--c-charcoal);
-  --text: var(--c-white);
-  --text-muted: var(--c-mid);
-  --border: #2a303a;
-  --accent: var(--c-amber);
-  --accent-hover: var(--c-orange);
-  --accent-text: var(--c-black);
-  --shadow: 0 4px 24px rgb(0 0 0 / 40%);
-  --shadow-hover: 0 12px 40px rgb(0 0 0 / 60%);
+:root[data-theme='light'] {
+  --bg: #f5f7fa;
+  --bg-alt: #edf1f5;
+  --surface: #fff;
+  --text: #141a22;
+  --text-muted: #5d6775;
+  --border: rgb(26 39 54 / 12%);
+  --accent: #d76b20;
+  --accent-hover: #b95714;
+  --accent-text: #fff;
+  --shadow: 0 16px 48px rgb(26 39 54 / 8%);
+  --shadow-hover: 0 24px 70px rgb(26 39 54 / 14%);
 }
 
 *,
@@ -69,10 +70,13 @@ html {
 body {
   min-width: 320px;
   margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse at 82% 4%, color-mix(in srgb, var(--accent) 6%, transparent), transparent 34%),
+    var(--bg);
+  background-attachment: fixed;
   color: var(--text);
-  line-height: 1.6;
-  transition: background 0.3s, color 0.3s;
+  line-height: 1.65;
+  transition: background-color 0.3s, color 0.3s;
 }
 
 button,
@@ -105,6 +109,16 @@ svg {
 
 img {
   max-width: 100%;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 #root {

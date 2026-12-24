@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const links = [
   ['Início', '#inicio'],
@@ -8,7 +8,7 @@ const links = [
   ['Projectos', '#projetos'],
   ['Certificações', '#certificacoes'],
   ['Contacto', '#contacto'],
-]
+] as const
 
 type NavbarProps = {
   theme: 'light' | 'dark'
@@ -17,7 +17,28 @@ type NavbarProps = {
 
 function Navbar({ theme, onThemeChange }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false)
+  const [activeLink, setActiveLink] = useState('#inicio')
   const toggleTheme = () => onThemeChange(theme === 'dark' ? 'light' : 'dark')
+
+  useEffect(() => {
+    const sections = links
+      .map(([, href]) => document.querySelector<HTMLElement>(href))
+      .filter((section): section is HTMLElement => section !== null)
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveLink(`#${entry.target.id}`)
+          }
+        })
+      },
+      { rootMargin: '-25% 0px -65% 0px' },
+    )
+
+    sections.forEach((section) => observer.observe(section))
+    return () => observer.disconnect()
+  }, [])
 
   return (
     <>
@@ -30,7 +51,9 @@ function Navbar({ theme, onThemeChange }: NavbarProps) {
             <ul className="nav-links">
               {links.map(([label, href]) => (
                 <li key={href}>
-                  <a href={href}>{label}</a>
+                  <a href={href} aria-current={activeLink === href ? 'location' : undefined}>
+                    {label}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -62,7 +85,12 @@ function Navbar({ theme, onThemeChange }: NavbarProps) {
       </header>
       <nav className={`mobile-menu${menuOpen ? ' open' : ''}`} aria-label="Navegação móvel">
         {links.map(([label, href]) => (
-          <a href={href} key={href} onClick={() => setMenuOpen(false)}>
+          <a
+            href={href}
+            key={href}
+            aria-current={activeLink === href ? 'location' : undefined}
+            onClick={() => setMenuOpen(false)}
+          >
             {label}
           </a>
         ))}
