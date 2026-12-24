@@ -2,8 +2,6 @@
 
 Portfólio pessoal criado com React, TypeScript e Vite.
 
-Coloca o ficheiro PDF do CV em `public/cv.pdf` para activar as ligações de descarregamento na página.
-
 ## Desenvolvimento
 
 ```sh
