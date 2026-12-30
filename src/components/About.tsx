@@ -5,24 +5,26 @@ function About() {
         <div className="about-grid">
           <div className="section-head">
             <span className="eyebrow">Sobre mim</span>
-            <h2>Curiosidade por tecnologia, foco em resolver.</h2>
+            <h2>Aprender, construir e partilhar conhecimento.</h2>
           </div>
           <div className="about-text">
             <p>
-              Sou Kevin Chambule, desenvolvedor de software com interesse profundo em construir
-              soluções web claras, organizadas e úteis. Gosto de entender o problema antes de
-              escrever a primeira linha de código — porque um bom sistema começa por uma boa
-              pergunta.
+              Sou Kevin Jacob Chambule, finalista do curso de Informática, no minor de Engenharia
+              de Desenvolvimento de Sistemas, na Universidade Pedagógica de Maputo. Tenho
+              experiência prática no desenvolvimento e teste de websites e aplicações, desde a
+              interface até à base de dados.
             </p>
             <p>
-              Aprendo de forma contínua, com projectos práticos e atenção aos detalhes. Valorizo
-              código legível, interfaces acessíveis e colaboração honesta. Estou aberto a
-              oportunidades onde possa crescer e contribuir de forma real.
+              A participação em jornadas científicas e o contacto com outros programadores na
+              MozTech ajudaram-me a ganhar experiência a apresentar projectos e a trocar ideias.
+              Em 2026, também partilhei conhecimentos de administração de bases de dados através
+              de workshops na Xtreme Innovation. Valorizo a resolução de problemas, o trabalho em
+              equipa, a proactividade e a aprendizagem contínua.
             </p>
             <div className="about-highlights">
-              <Highlight title="Áreas de interesse" description="Web, mobile, APIs e UI/UX." icon={<LayersIcon />} />
-              <Highlight title="Formação" description="Desenvolvimento de Software." icon={<GraduationIcon />} />
-              <Highlight title="Disponibilidade" description="Aberto a projectos e estágios." icon={<ClockIcon />} />
+              <Highlight title="Formação" description="4.º ano de Informática na UP-Maputo." icon={<GraduationIcon />} />
+              <Highlight title="Idiomas" description="Português fluente · Inglês básico." icon={<LayersIcon />} />
+              <Highlight title="Em aprendizagem" description="Testes de software e QA." icon={<ClockIcon />} />
             </div>
           </div>
         </div>
@@ -31,7 +33,15 @@ function About() {
   )
 }
 
-function Highlight({ title, description, icon }: { title: string; description: string; icon: React.ReactNode }) {
+function Highlight({
+  title,
+  description,
+  icon,
+}: {
+  title: string
+  description: string
+  icon: React.ReactNode
+}) {
   return (
     <article className="highlight">
       <div className="h-icon">{icon}</div>

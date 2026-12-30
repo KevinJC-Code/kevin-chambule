@@ -6,8 +6,11 @@ function Skills() {
       <div className="container">
         <div className="section-head">
           <span className="eyebrow">Competências</span>
-          <h2>Stack técnico organizado por áreas.</h2>
-          <p>Tecnologias que uso com regularidade e boas práticas que aplico no dia a dia.</p>
+          <h2>Tecnologias e ferramentas.</h2>
+          <p>
+            Competências desenvolvidas na formação e em projectos práticos. Java e Spring Boot
+            encontram-se em aprendizagem.
+          </p>
         </div>
         <div className="skills-grid">
           {skills.map((skill) => (
@@ -26,6 +29,10 @@ function Skills() {
             </article>
           ))}
         </div>
+        <p className="learning-note">
+          <span className="learning-dot" />
+          Actualmente a aprofundar testes de software e QA testing.
+        </p>
       </div>
     </section>
   )

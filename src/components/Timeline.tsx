@@ -11,7 +11,7 @@ function Timeline() {
         </div>
         <div className="timeline">
           {timeline.map((item) => (
-            <article className="tl-item" key={item.year}>
+            <article className="tl-item" key={`${item.year}-${item.title}`}>
               <div className="tl-year">{item.year}</div>
               <h3>{item.title}</h3>
               <p>{item.description}</p>

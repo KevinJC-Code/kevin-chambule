@@ -1,18 +1,18 @@
 import portrait from '../assets/2.jpg'
-//www.com
+
 function Hero() {
   return (
     <section className="hero" id="inicio">
       <div className="container">
         <div className="hero-grid">
           <div>
-            <span className="eyebrow">Desenvolvedor de Software &amp; Soluções TI</span>
+            <span className="eyebrow">Técnico de Tecnologias de Informação</span>
             <h1>
-              Construo sistemas web <em>funcionais</em> e focados em resolver problemas reais.
+              Desenvolvimento web e de software <em>com propósito.</em>
             </h1>
             <p className="hero-copy">
-              Desenvolvimento de aplicações web modernas, responsivas e cuidadas — com
-              transparência, vontade de aprender e foco no valor que entrego.
+              Finalista de Informática na Universidade Pedagógica de Maputo, com experiência
+              prática no desenvolvimento, integração e teste de aplicações web.
             </p>
             <div className="hero-cta">
               <a href="#projetos" className="btn btn-primary">
@@ -21,13 +21,10 @@ function Hero() {
               <a href="#contacto" className="btn btn-outline">
                 Entrar em Contacto
               </a>
-              <a href="/cv.pdf" className="btn btn-outline" download>
-                Descarregar CV
-              </a>
             </div>
             <div className="availability">
               <span className="dot" />
-              Disponível para projectos, estágios e colaborações
+              Disponibilidade imediata · Maputo, Moçambique
             </div>
           </div>
           <div className="hero-photo">

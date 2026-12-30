@@ -6,7 +6,6 @@ const links = [
   ['Percurso', '#percurso'],
   ['Competências', '#competencias'],
   ['Projectos', '#projetos'],
-  ['Certificações', '#certificacoes'],
   ['Contacto', '#contacto'],
 ] as const
 

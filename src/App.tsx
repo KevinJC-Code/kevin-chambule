@@ -1,12 +1,10 @@
 import { useEffect, useState } from 'react'
 import About from './components/About'
-import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Projects from './components/Projects'
-import Services from './components/Services'
 import Skills from './components/Skills'
 import Timeline from './components/Timeline'
 import './App.css'
@@ -31,7 +29,7 @@ function App() {
 
   useEffect(() => {
     const revealElements = document.querySelectorAll<HTMLElement>(
-      'main > section, .highlight, .tl-item, .skill-card, .project-card, .cert-card, .service-card',
+      'main > section, .highlight, .tl-item, .skill-card, .project-card',
     )
 
     if (!('IntersectionObserver' in window)) {
@@ -88,8 +86,6 @@ function App() {
         <Timeline />
         <Skills />
         <Projects />
-        <Certifications />
-        <Services />
         <Contact />
       </main>
       <Footer />

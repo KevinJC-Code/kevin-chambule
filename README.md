@@ -12,7 +12,7 @@ npm run dev
 ## Estrutura
 
 - `src/components/` contém as secções e os elementos da interface.
-- `src/data/` contém os dados de competências, percurso, projectos e certificações.
+- `src/data/` contém os dados de competências, percurso e projectos.
 - `src/App.tsx` compõe a página e gere o tema claro/escuro.
 - `src/App.css` contém os estilos dos componentes e os breakpoints responsivos.
 - `src/index.css` define os estilos globais e as variáveis de tema.
