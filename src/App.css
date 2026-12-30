@@ -1131,7 +1131,7 @@ section.alt::before {
 
 .hero-photo::before {
   position: absolute;
-  z-index: 1;
+  z-index: 2;
   inset: 9%;
   border: 1px dashed rgb(255 255 255 / 28%);
   border-radius: 50%;
@@ -1140,14 +1140,19 @@ section.alt::before {
 }
 
 .hero-photo::after {
+  z-index: 1;
   background: radial-gradient(circle at 30% 20%, rgb(255 255 255 / 20%), transparent 58%);
+  pointer-events: none;
 }
 
-.hero-photo .initials {
-  z-index: 2;
-  font-family: var(--heading);
-  font-size: clamp(5rem, 11vw, 8rem);
-  text-shadow: 0 10px 40px rgb(0 0 0 / 28%);
+.hero-photo .portrait {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
 }
 
 .availability .dot {

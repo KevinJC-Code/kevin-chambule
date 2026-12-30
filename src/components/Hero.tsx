@@ -1,3 +1,5 @@
+import portrait from '../assets/2.jpg'
+//www.com
 function Hero() {
   return (
     <section className="hero" id="inicio">
@@ -28,8 +30,8 @@ function Hero() {
               Disponível para projectos, estágios e colaborações
             </div>
           </div>
-          <div className="hero-photo" aria-label="Foto de perfil de Kevin Chambule">
-            <span className="initials">KC</span>
+          <div className="hero-photo">
+            <img className="portrait" src={portrait} alt="Kevin Chambule" />
           </div>
         </div>
       </div>
